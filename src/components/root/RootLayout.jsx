@@ -32,7 +32,7 @@ const RootLayout = () => {
  <Footer />
  <Footer2 />
  {showArrow && (
-      <div className='fixed bottom-6 right-[4px]'>
+      <div className='fixed bottom-12 right-7'>
         <FaAnglesUp onClick={handleScroll} className='bg-[#f66db4] p-2 rounded-full cursor-pointer text-4xl text-white hover:scale-110 hover:bg-[#00C1FE] transition-transform duration-300 ease-in-out' />
       </div>
  )}

@@ -12,7 +12,7 @@ const Footer2 = () => {
               <h2 className='font-lato text-[16px] text-[#8A8FB9] font-normal' >©Webecy - All Rights Reserved</h2>
             </div>
           
-              <div className='flex  gap-x-3 text-white'>
+              <div className='flex  gap-7 text-white'>
                 <div className='bg-[rgb(91,96,244)] p-1 rounded-full cursor-pointer'>
                   <FaFacebook className='text-[12px] md:text-[16px]' />
                 </div>

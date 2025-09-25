@@ -13,7 +13,7 @@
 .fea_slick .slick-dots{
   position: absolute;
   left: 50%;
-  bottom: 15;
+  bottom: 0;
   transform: translateX(-50%);
 } 
 .fea_slick .slick-dots li {

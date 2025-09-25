@@ -5,6 +5,7 @@ import FeaturePro from '../components/FeaturePro'
 import LatestPro from "../components/LetestPro"
 import ShopOffer from '../components/ShopOffer'
 import UniqFeature from '../components/UniqFeature'
+import DiscountIteam from '../components/DiscountIteam'
 
 
 const Home = () => {
@@ -15,6 +16,7 @@ const Home = () => {
    <LatestPro />
    <ShopOffer />
    <UniqFeature />
+   <DiscountIteam />
    
    </>
   

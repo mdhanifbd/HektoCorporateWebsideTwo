@@ -3,7 +3,7 @@ import Container from './Container'
 import So24 from "../assets/so24support.png"
 import SoCash from "../assets/soCashback.png"
 import SoFree from "../assets/soFreeDelevery.png"
-import SoPremiumquality from "../assets/SoPremiumquality.png"
+import SoPremiumquality from "../assets/soPremiumquality.png"
 
 const ShopOffer = () => {
   return (
